@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revista das Emoções · proposta de identidade</title>
+<meta name="claude:search" content="Proposta de identidade visual editorial para um perfil de Instagram sobre educação emocional voltado a pais, no formato de uma revista diária. Traz um diagnóstico das artes atuais, o conceito, a paleta, a tipografia, maquetes de capa, artigo, citação e story, as editorias com exemplos de pautas e uma rotina semanal. Parece um manual de marca ou um guia de estilo de revista.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;0,6..96,800;1,6..96,400;1,6..96,600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Hanken+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4efe7,#15121c);--ink:light-dark(#1c1726,#efe9df);--mute:light-dark(#62596e,#a79fb2);--line:light-dark(#d9d0c3,#2e2838);
+--plum:#2a1838;--paper:#f4efe7;
+--raiz:#6d3f7c;--medo:#4f7ea6;--raiva:#a8302c;--alegria:#d9a521;--afeto:#c55784;
+--serif:'Bodoni Moda',Didot,'Times New Roman',serif;--text:'Newsreader',Georgia,serif;--sans:'Hanken Grotesk',system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--text);overflow-x:clip}
+html{scroll-padding-top:72px}
+.scroll{overflow-x:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,48px);max-width:18ch}
+h3{font-size:24px}
+p{margin:0 0 1em;max-width:66ch}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:72px 0;border-top:1px solid var(--line)}
+.lede{font-size:20px;color:var(--mute);margin-top:18px}
+.lab{font:600 14px/1.3 var(--sans);color:var(--mute);margin-bottom:14px}
+
+/* nav */
+nav{border-bottom:1px solid var(--line);background:var(--bg)}
+nav .w{display:flex;gap:22px;padding-block:14px;white-space:nowrap}
+nav a{font:600 14px var(--sans);color:var(--ink);text-decoration:none;flex:none}
+nav a:hover{color:var(--raiz)}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
+
+/* hero */
+.hero{background:var(--plum);color:var(--paper);padding:56px 0 72px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,6.4vw,76px);font-weight:400}
+.hero h1 i{font-weight:400}
+.hero p{color:#d8cfe0;font-size:19px}
+.hero .lab{color:#b9a9c7}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips span{font:600 13px var(--sans);padding:7px 12px;border-radius:99px;color:#fff}
+@media(max-width:820px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+
+/* ===== mockups: everything in cqw so they scale ===== */
+.mk{container-type:inline-size;aspect-ratio:4/5;position:relative;overflow:hidden;border-radius:4px;box-shadow:0 18px 50px -18px #0008;font-family:var(--text)}
+.mk.st{aspect-ratio:9/16}
+.mk *{margin:0}
+.mast{display:flex;justify-content:space-between;align-items:baseline;font:600 2.6cqw var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:5cqw 6cqw 0}
+.logo{font-family:var(--serif);font-weight:400;font-size:12.5cqw;line-height:.9;letter-spacing:-.02em;padding:2cqw 6cqw 0}
+.logo i{font-size:.5em;display:block;letter-spacing:.01em}
+.rule{height:.4cqw;background:currentColor;margin:3cqw 6cqw 0;opacity:.85}
+.rule.th{height:.2cqw;margin-top:.8cqw}
+.cv-h{position:absolute;left:6cqw;right:6cqw;bottom:16cqw;font-family:var(--serif);font-weight:400;font-size:10.4cqw;line-height:1}
+.cv-h em{font-style:italic}
+.kick{font:700 2.7cqw var(--sans);letter-spacing:.16em;text-transform:uppercase;margin-bottom:3cqw}
+.foot{position:absolute;left:6cqw;right:6cqw;bottom:5cqw;display:flex;justify-content:space-between;font:600 2.5cqw var(--sans);letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.dots{display:flex;gap:1.4cqw}.dots i{width:2.2cqw;height:2.2cqw;border-radius:50%;display:block}
+.circle{position:absolute;border-radius:50%}
+.art{padding:7cqw 7cqw 0}
+.art h4{font-family:var(--serif);font-weight:600;font-size:7.6cqw;line-height:1.04;margin-top:2cqw}
+.art .dek{font-style:italic;font-size:3.9cqw;line-height:1.35;margin-top:3cqw;opacity:.8}
+.art .bd{font-size:3.6cqw;line-height:1.5;margin-top:4cqw}
+.art .bd::first-letter{font-family:var(--serif);float:left;font-size:13cqw;line-height:.82;padding:1cqw 1.6cqw 0 0;font-weight:600;color:var(--c)}
+.q{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 9cqw}
+.q .mk-q{font-family:var(--serif);font-size:24cqw;line-height:.6;height:11cqw}
+.q p{font-family:var(--serif);font-style:italic;font-size:7.4cqw;line-height:1.18;max-width:none}
+.q small{font:600 2.8cqw var(--sans);letter-spacing:.14em;text-transform:uppercase;margin-top:6cqw;opacity:.75}
+
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,300px);gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 24px}
+.gal figure{margin:0;scroll-snap-align:start}
+.gal figcaption{font:600 14px/1.4 var(--sans);margin-top:14px}
+.gal figcaption span{display:block;font:400 15px/1.45 var(--text);color:var(--mute);margin-top:4px}
+.gctl{display:flex;gap:10px;margin:26px 0 8px}
+.gctl button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:18px;cursor:pointer}
+.gctl button:focus-visible{outline:2px solid var(--raiz);outline-offset:2px}
+
+/* diag */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;margin-top:36px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.cmp{display:grid;gap:0}
+.cmp div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+.cmp div:first-child{font:700 14px var(--sans);color:var(--mute)}
+.cmp b{font-weight:500}
+.now img{width:100%;border-radius:4px}
+ul.obs{padding:0;margin:0;list-style:none}
+ul.obs li{padding:14px 0;border-bottom:1px solid var(--line)}
+ul.obs li strong{font-family:var(--sans);font-size:15px;display:block}
+
+/* palette */
+.pal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;margin-top:36px}
+.pal div{padding:90px 16px 16px;color:#fff;font:600 14px/1.35 var(--sans)}
+.pal div span{display:block;font:400 14px var(--text);opacity:.85}
+.base{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2px;margin-top:2px}
+.base div{padding:26px 16px;font:600 14px/1.35 var(--sans)}
+.base span{display:block;font:400 14px var(--text);opacity:.8}
+
+/* type */
+.ty{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;margin-top:36px;align-items:start}
+@media(max-width:760px){.ty{grid-template-columns:minmax(0,1fr)}}
+.spec{border-top:1px solid var(--line);padding:18px 0}
+.spec .n{font:600 13px var(--sans);color:var(--mute)}
+.d1{font:400 clamp(44px,7vw,84px)/1 var(--serif)}
+.d2{font:italic 400 30px/1.2 var(--serif)}
+.d3{font:400 19px/1.55 var(--text)}
+.d4{font:700 13px var(--sans);letter-spacing:.16em;text-transform:uppercase}
+ul.el{margin:0;padding:0;list-style:none}
+ul.el li{padding:12px 0;border-bottom:1px solid var(--line)}
+ul.el b{font-family:var(--sans);font-size:15px}
+
+/* editorias */
+.eds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:2px;margin-top:36px}
+.ed{padding:28px 26px 30px;color:#fff}
+.ed h3{font-size:30px;font-weight:400}
+.ed .what{font-size:16px;opacity:.9;margin:10px 0 18px}
+.ed ol{margin:0;padding:0 0 0 1.1em;font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.3}
+.ed ol li{margin-bottom:10px}
+
+/* week */
+.wk{margin-top:36px;display:grid;gap:2px}
+.wk div{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1.4fr);gap:18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.wk .d{font:700 15px var(--sans)}
+.wk .f{font:600 14px var(--sans);display:flex;align-items:center;gap:10px}
+.wk .f i{width:12px;height:12px;border-radius:50%;flex:none}
+.wk .t{font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.25}
+@media(max-width:640px){.wk div{grid-template-columns:minmax(0,1fr)}.wk div{gap:4px}}
+
+/* voice */
+.vo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px;margin-top:36px}
+.vo>div{padding:24px;background:light-dark(#ebe4d8,#1f1a28)}
+.vo h3{font-size:22px;margin-bottom:12px}
+.vo ul{margin:0;padding-left:1.1em}
+.vo li{margin-bottom:10px}
+@media(max-width:640px){.vo{grid-template-columns:minmax(0,1fr)}}
+.ex{display:grid;gap:2px;margin-top:2px}
+.ex div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px}
+.ex p{margin:0;padding:18px 24px;background:light-dark(#ebe4d8,#1f1a28);font-size:16px;max-width:none}
+.ex p:first-child{text-decoration:line-through;text-decoration-color:var(--raiva);color:var(--mute)}
+.ex p:last-child{font-family:var(--serif);font-style:italic;font-size:18px}
+
+.steps{counter-reset:s;margin:32px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+.steps li{border-top:3px solid var(--raiz);padding-top:14px}
+.steps b{font-family:var(--sans);display:block;margin-bottom:6px}
+footer{background:var(--plum);color:#cfc4da;padding:40px 0;font:14px/1.5 var(--sans)}
+</style>
+</head>
+<body>
+
+<nav><div class="w scroll">
+<a href="#diagnostico">Diagnóstico</a><a href="#conceito">Conceito</a><a href="#paleta">Paleta</a><a href="#tipografia">Tipografia</a><a href="#formatos">Formatos</a><a href="#editorias">Editorias</a><a href="#rotina">Rotina</a><a href="#voz">Tom de voz</a><a href="#proximos">Próximos passos</a>
+</div></nav>
+
+<header class="hero"><div class="w">
+ <div>
+  <div class="lab">Oficina das Emoções · proposta de identidade</div>
+  <h1>Uma revista que os pais <i>param para ler</i> todos os dias.</h1>
+  <p style="margin-top:22px">Sai a lógica de convite e evento. Entra a lógica de publicação: edição numerada, editorias fixas, manchetes que vão à raiz do comportamento e um visual de revista de autoridade. As cinco cores das emoções do logo continuam, mas passam a organizar o conteúdo, uma cor por editoria.</p>
+  <div class="chips"><span style="background:var(--raiz)">A Raiz</span><span style="background:var(--medo)">Por trás do comportamento</span><span style="background:var(--afeto)">Espelho</span><span style="background:var(--raiva)">Na prática</span><span style="background:var(--alegria);color:#2a1838">Carta aos pais</span></div>
+ </div>
+ <div id="heroCover" style="max-width:420px;width:100%;justify-self:center"></div>
+</div></header>
+
+<section id="diagnostico"><div class="w">
+ <div class="lab">1 · Diagnóstico</div>
+ <h2>Hoje a marca fala como um aviso de evento</h2>
+ <p class="lede">Análise feita a partir das quatro peças mais recentes que estão no repositório (aula "Como educar filhos emocionalmente saudáveis"). O perfil do Instagram não pôde ser lido diretamente; vale confirmar estes pontos com o feed completo.</p>
+ <div class="two">
+  <ul class="obs">
+   <li><strong>Visual de anúncio, não de conteúdo</strong>Fundo marinho, amarelo vibrante, selo "É AMANHÔ e caixa-alta pesada: funciona para urgência, mas lê como promoção. Autoridade pede calma e espaço.</li>
+   <li><strong>Tudo grita ao mesmo tempo</strong>Título, data, horário e CTA têm peso parecido. Não há hierarquia de leitura, então nada convida a parar e ler.</li>
+   <li><strong>As cinco cores estão decorando, não significando</strong>A faixa colorida no rodapé é bonita, mas não diz nada. É o ativo mais forte da marca e pode virar sistema.</li>
+   <li><strong>O logo é lúdico, o público é adulto</strong>As carinhas e a letra manuscrita falam com a criança. Na revista, o logo vira assinatura discreta e quem fala com os pais é o título.</li>
+   <li><strong>O conteúdo fica no "o quê", não no "porquê"</strong>As peças anunciam a aula; não mostram o pensamento por trás dela. O que gera autoridade é a ideia publicada todos os dias, não o convite.</li>
+  </ul>
+  <div class="cmp">
+   <div><span>Hoje</span><span>Revista das Emoções</span></div>
+   <div><b>Poppins em caixa-alta</b><b>Serifa Bodoni + texto Newsreader</b></div>
+   <div><b>Marinho + amarelo neon</b><b>Papel, ameixa profunda e cores das emoções suavizadas</b></div>
+   <div><b>Selos, pílulas, ícones</b><b>Fio, fólio, capitular, número da edição</b></div>
+   <div><b>Urgência ("É hoje!!!")</b><b>Ritual ("Edição de hoje")</b></div>
+   <div><b>Promove a aula</b><b>Publica a ideia; a aula vira consequência</b></div>
+   <div><b>Cada post é avulso</b><b>Cada post pertence a uma editoria</b></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="conceito"><div class="w">
+ <div class="lab">2 · Conceito</div>
+ <h2>Revista das Emoções: uma edição por dia, uma raiz por edição</h2>
+ <div class="two">
+  <div>
+   <p>Cada post é tratado como uma edição de revista: tem número ("Nº 048"), data, editoria e uma manchete. O carrossel é a matéria: capa, abertura, desenvolvimento, pergunta ao leitor e assinatura.</p>
+   <p>A promessa para os pais é simples: <em>"Todo dia, cinco minutos para entender o que existe por trás do que o seu filho faz, e do que você faz."</em></p>
+   <p>A numeração cria hábito e coleção: o pai sabe que amanhã tem a próxima edição, e o feed passa a parecer um acervo.</p>
+  </div>
+  <div>
+   <p><b style="font-family:var(--sans)">Por que funciona para comunicar a raiz</b></p>
+   <p>O formato de revista autoriza textos mais longos e mais densos, coisa que um visual de anúncio não sustenta. A estética séria tira o assunto do "dica rápida" e o coloca no lugar de conhecimento: padrões que passam de geração em geração, a emoção por trás da birra, a história dos próprios pais.</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="paleta"><div class="w">
+ <div class="lab">3 · Paleta</div>
+ <h2>As cinco emoções do logo, mais maduras</h2>
+ <p class="lede">Mesmas cinco matizes da faixa atual, com menos saturação e mais profundidade. Cada uma passa a ser a cor de uma editoria; o fundo é sempre papel ou ameixa.</p>
+ <div class="pal" id="pal"></div>
+ <div class="base">
+  <div style="background:#f4efe7;color:#1c1726">Papel<span>#F4EFE7 · fundo das matérias</span></div>
+  <div style="background:#2a1838;color:#f4efe7">Ameixa<span>#2A1838 · capas e citações</span></div>
+  <div style="background:#1c1726;color:#f4efe7">Tinta<span>#1C1726 · texto</span></div>
+ </div>
+</div></section>
+
+<section id="tipografia"><div class="w">
+ <div class="lab">4 · Tipografia e elementos</div>
+ <h2>A letra é que dá a seriedade</h2>
+ <div class="ty">
+  <div>
+   <div class="spec"><div class="n">Manchete · Bodoni Moda 400</div><div class="d1">A birra é um recado</div></div>
+   <div class="spec"><div class="n">Linha fina e citação · Bodoni Moda itálico</div><div class="d2">O que o seu filho não consegue dizer, ele mostra.</div></div>
+   <div class="spec"><div class="n">Texto corrido · Newsreader 400</div><div class="d3">Antes de corrigir o comportamento, vale perguntar o que ele está tentando resolver. Quase sempre há uma necessidade que ainda não encontrou palavras.</div></div>
+   <div class="spec"><div class="n">Editoria e fólio · Hanken Grotesk 700, espaçada</div><div class="d4">A Raiz · Nº 048 · 15 dez</div></div>
+  </div>
+  <ul class="el">
+   <li><b>Cabeçalho (masthead)</b><br>"Revista das Emoções" em Bodoni, com fio duplo embaixo. Aparece em toda capa, como numa banca.</li>
+   <li><b>Fólio</b><br>Editoria à esquerda, número da edição à direita, em letra pequena e espaçada.</li>
+   <li><b>Capitular</b><br>Primeira letra do texto grande, na cor da editoria.</li>
+   <li><b>Cinco pontos</b><br>As carinhas do logo viram cinco pontos coloridos; o da editoria do dia fica cheio.</li>
+   <li><b>Logo</b><br>Só na última lâmina e pequeno, como assinatura de editora.</li>
+   <li><b>Fotografia</b><br>Quando houver, em tons quentes e sem pose: mãos, um olhar, uma mochila no chão. Nada de banco de imagem sorridente.</li>
+  </ul>
+ </div>
+</div></section>
+
+<section id="formatos"><div class="w">
+ <div class="lab">5 · Formatos</div>
+ <h2>Do feed ao story, tudo com cara de publicação</h2>
+ <p class="lede">Maquetes no tamanho de proporção do Instagram (4:5 no feed, 9:16 no story). Textos de exemplo.</p>
+ <div class="gctl"><button id="gp" aria-label="Anterior">←</button><button id="gn" aria-label="Próximo">→</button></div>
+ <div class="gal" id="gal" tabindex="0"></div>
+</div></section>
+
+<section id="editorias"><div class="w">
+ <div class="lab">6 · Editorias</div>
+ <h2>Cinco editorias, todas apontando para a raiz</h2>
+ <p class="lede">Cada uma tem sua cor e um papel claro. Pautas de exemplo, prontas para virar edição.</p>
+ <div class="eds" id="eds"></div>
+</div></section>
+
+<section id="rotina"><div class="w">
+ <div class="lab">7 · Rotina editorial</div>
+ <h2>Uma semana de revista</h2>
+ <p class="lede">Uma edição por dia no feed e um "Leitura do dia" nos stories, que leva ao post.</p>
+ <div class="wk" id="wk"></div>
+</div></section>
+
+<section id="voz"><div class="w">
+ <div class="lab">8 · Tom de voz</div>
+ <h2>Desperta sem culpar</h2>
+ <div class="vo">
+  <div><h3>Fazemos</h3><ul><li>Manchetes curtas, com uma virada: "A birra não é o problema. É o recado."</li><li>Nomear a origem: história familiar, padrões herdados, o que a criança está tentando resolver.</li><li>Falar com o adulto de igual para igual, com calma.</li><li>Terminar com uma pergunta para o pai responder para si mesmo.</li></ul></div>
+  <div><h3>Evitamos</h3><ul><li>Pontos de exclamação em série, caixa-alta e emojis no título.</li><li>Listas de "5 dicas rápidas" sem explicar o porquê.</li><li>Culpa ("você está traumatizando o seu filho").</li><li>Promoção em toda peça: a aula entra em 1 de cada 7 edições.</li></ul></div>
+ </div>
+ <div class="ex" id="ex"></div>
+</div></section>
+
+<section id="proximos"><div class="w">
+ <div class="lab">9 · Próximos passos</div>
+ <h2>Do conceito para o feed</h2>
+ <ol class="steps">
+  <li><b>Validar a direção</b>Escolher entre esta paleta e uma variação só com ameixa e papel, e aprovar o nome "Revista das Emoções".</li>
+  <li><b>Templates</b>Montar os modelos de capa, matéria, citação, story e capa de reels no Canva, para a equipe preencher.</li>
+  <li><b>Primeiras 14 edições</b>Escrever duas semanas de pautas nas cinco editorias antes de lançar, para manter o ritmo.</li>
+  <li><b>Virada do feed</b>Lançar com uma "Edição Nº 001 · Carta aos pais" apresentando a revista e o que muda.</li>
+ </ol>
+</div></section>
+
+<footer><div class="w">Proposta para a Oficina das Emoções · dezembro de 2026. Textos das maquetes e pautas são exemplos para discussão.</div></footer>
+
+<script>
+{
+const C={raiz:'#6d3f7c',medo:'#4f7ea6',raiva:'#a8302c',alegria:'#d9a521',afeto:'#c55784'};
+const dots=a=>`<div class="dots">${Object.entries(C).map(([k,v])=>`<i style="${k===a?'background:'+v:'border:.3cqw solid '+v}"></i>`).join('')}</div>`;
+const mast=(n,ed)=>`<div class="mast"><span>${ed}</span><span>Nº ${n}</span></div>`;
+
+const cover=(o)=>`<div class="mk" style="background:${o.bg};color:${o.fg}">
+ <div class="circle" style="width:36cqw;height:36cqw;right:6cqw;top:35cqw;background:${o.c}"></div>
+ <div style="position:relative">${mast(o.n,'15 de dezembro')}
+ <div class="logo">Revista<i>das Emoções</i></div><div class="rule"></div><div class="rule th"></div></div>
+ <div class="cv-h"><div class="kick" style="color:${o.kc||o.c}">${o.ed}</div>${o.h}</div>
+ <div class="foot"><span>Oficina das Emoções</span>${dots(o.a)}</div></div>`;
+
+const article=(o)=>`<div class="mk" style="background:#f4efe7;color:#1c1726">
+ <div style="padding-top:1cqw">${mast(o.n,`<span style="color:${o.c}">${o.ed}</span>`)}</div>
+ <div class="art"><h4>${o.h}</h4><div class="dek">${o.dek}</div>
+ <div class="bd" style="--c:${o.c}">${o.bd}</div></div>
+ <div class="foot"><span>2 / 6</span>${dots(o.a)}</div></div>`;
+
+const quote=(o)=>`<div class="mk" style="background:${o.bg};color:#f4efe7"><div class="q">
+ <div class="mk-q" style="color:${o.c}">“</div><p>${o.q}</p><small>${o.by}</small></div>
+ <div class="foot"><span>Revista das Emoções</span>${dots(o.a)}</div></div>`;
+
+const story=(o)=>`<div class="mk st" style="background:#2a1838;color:#f4efe7">
+ <div style="padding-top:12cqw">${mast(o.n,'Leitura do dia')}</div>
+ <div class="logo" style="font-size:11cqw">Revista<i>das Emoções</i></div><div class="rule"></div><div class="rule th"></div>
+ <div style="margin:12cqw 6cqw 0;background:#f4efe7;color:#1c1726;padding:6cqw;border-radius:1cqw">
+  <div class="kick" style="color:${o.c}">${o.ed}</div>
+  <div style="font-family:var(--serif);font-size:8.4cqw;line-height:1.05">${o.h}</div>
+  <div style="font-style:italic;font-size:4cqw;margin-top:4cqw;opacity:.75">${o.dek}</div></div>
+ <div style="position:absolute;left:6cqw;right:6cqw;bottom:22cqw;font:600 3.6cqw var(--sans);letter-spacing:.1em;text-transform:uppercase;text-align:center">Leia a edição completa no feed ↓</div>
+ <div class="foot">${dots(o.a)}<span>5 min de leitura</span></div></div>`;
+
+const heroO={bg:'#f4efe7',fg:'#1c1726',c:C.raiz,a:'raiz',n:'048',ed:'A Raiz',h:'Você grita porque <em>um dia ninguém</em> te ouviu'};
+document.getElementById('heroCover').innerHTML=cover(heroO);
+
+const items=[
+ ['Capa do carrossel, editoria A Raiz','Primeira lâmina: cabeçalho fixo, número da edição e uma manchete forte.',cover(heroO)],
+ ['Capa em ameixa, editoria Por trás do comportamento','Versão escura para alternar no feed e dar ritmo de banca.',cover({bg:'#2a1838',fg:'#f4efe7',c:C.medo,kc:'#9cc0df',a:'medo',n:'049',ed:'Por trás do comportamento',h:'A birra não é o problema. <em>É o recado.</em>'})],
+ ['Página de matéria','Lâminas internas em papel, com linha fina em itálico e capitular na cor da editoria.',article({c:C.raiz,a:'raiz',n:'048',ed:'A Raiz',h:'O grito que vem de longe',dek:'Muitas vezes reagimos aos filhos com a voz que ouvimos na infância.',bd:'Quando a paciência acaba de repente, raramente é só pelo copo que caiu. Há uma memória antiga sendo tocada: a de não ter sido escutado. Reconhecer isso não é buscar culpados; é o primeiro passo para escolher outra resposta.'})],
+ ['Citação','Para salvar e compartilhar. Uma frase, muito espaço, a cor da editoria só nas aspas.',quote({bg:'#2a1838',c:C.afeto,a:'afeto',q:'Os filhos não precisam de pais perfeitos. Precisam de pais que se perguntem de onde vem o que sentem.',by:'Espelho · Nº 050'})],
+ ['Story "Leitura do dia"','Chamada diária que leva ao post do feed e cria o hábito.',story({c:C.raiva,a:'raiva',n:'051',ed:'Na prática',h:'O que dizer no lugar de "não foi nada"',dek:'Três frases que validam sem dramatizar.'})]
+];
+document.getElementById('gal').innerHTML=items.map(([t,d,h])=>`<figure>${h}<figcaption>${t}<span>${d}</span></figcaption></figure>`).join('');
+const gal=document.getElementById('gal');
+const step=d=>{const f=gal.querySelector('figure');gal.scrollBy({left:d*(f.offsetWidth+28),behavior:'smooth'})};
+document.getElementById('gp').onclick=()=>step(-1);
+document.getElementById('gn').onclick=()=>step(1);
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+const P=[['raiz','A Raiz','#6D3F7C · antes #874A97'],['medo','Por trás do comportamento','#4F7EA6 · antes #66A4D7'],['afeto','Espelho','#C55784 · antes #EB649F'],['raiva','Na prática','#A8302C · antes #CA1A1C'],['alegria','Carta aos pais','#D9A521 · antes #FCD315']];
+document.getElementById('pal').innerHTML=P.map(([k,n,h])=>`<div style="background:${C[k]};${k==='alegria'?'color:#2a1838':''}">${n}<span>${h}</span></div>`).join('');
+
+const E=[
+ ['raiz','A Raiz','A origem dos padrões: história familiar, o que se herda sem perceber, o que se repete.',['Você grita porque um dia ninguém te ouviu','Herança emocional: o que passa de pais para filhos sem ninguém dizer','"Na minha época era assim e eu sobrevivi"']],
+ ['medo','Por trás do comportamento','O que a criança está tentando resolver com aquilo que faz.',['A birra não é o problema. É o recado.','Filho que mente: medo de quê?','A criança ansiosa numa casa com pressa']],
+ ['afeto','Espelho','As emoções dos próprios pais: cansaço, culpa, raiva, comparação.',['A culpa que você sente não educa ninguém','Quando o seu filho te irrita, o que ele está tocando?','Pais esgotados não conseguem acolher']],
+ ['raiva','Na prática','Ferramentas e frases concretas, sempre explicando o porquê.',['O que dizer no lugar de "não foi nada"','Como nomear uma emoção em 3 passos','Limite com afeto: o roteiro de 30 segundos']],
+ ['alegria','Carta aos pais','Texto reflexivo e pessoal da Oficina, uma vez por semana. É onde a aula e os serviços entram com naturalidade.',['Carta a quem perdeu a paciência hoje','O que aprendemos com 100 famílias este ano','Convite: aula para pais, edição de janeiro']]
+];
+document.getElementById('eds').innerHTML=E.map(([k,n,w,l])=>`<div class="ed" style="background:${C[k]};${k==='alegria'?'color:#2a1838':''}"><h3>${n}</h3><p class="what">${w}</p><ol>${l.map(x=>`<li>${x}</li>`).join('')}</ol></div>`).join('');
+
+const W=[['Segunda','raiz','A Raiz','Carrossel longo: um padrão herdado'],['Terça','medo','Por trás do comportamento','Carrossel: um comportamento decifrado'],['Quarta','afeto','Espelho','Citação + legenda longa'],['Quinta','raiva','Na prática','Carrossel com roteiro ou frases'],['Sexta','medo','Por trás do comportamento','Reels: pai ou mãe lendo a manchete'],['Sábado','afeto','Espelho','Citação para salvar'],['Domingo','alegria','Carta aos pais','Texto reflexivo; convite quando houver aula']];
+document.getElementById('wk').innerHTML=W.map(([d,k,n,t])=>`<div><span class="d">${d}</span><span class="f"><i style="background:${C[k]}"></i>${n}</span><span class="t">${t}</span></div>`).join('');
+
+const X=[['COMO EDUCAR FILHOS EMOCIONALMENTE SAUDÁVEIS!!!','Filhos emocionalmente saudáveis começam pelos pais'],['5 dicas para acabar com a birra 😱','A birra não é o problema. É o recado.'],['É HOJE!!! Aula gratuita 💛','Carta aos pais: hoje à noite, uma conversa sobre o que vocês sentem']];
+document.getElementById('ex').innerHTML=X.map(([a,b])=>`<div><p>${a}</p><p>${b}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
