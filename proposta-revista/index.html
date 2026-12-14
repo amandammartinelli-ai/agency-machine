@@ -144,13 +144,18 @@ ul.el b{font-family:var(--sans);font-size:15px}
 .steps{counter-reset:s;margin:32px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
 .steps li{border-top:3px solid var(--raiz);padding-top:14px}
 .steps b{font-family:var(--sans);display:block;margin-bottom:6px}
+.grid9{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;max-width:760px;margin-top:36px}
+.grid9 .mk{box-shadow:0 0 0 1px var(--line);border-radius:0}
+.reel .ph{position:absolute;inset:0;background:radial-gradient(circle at 35% 30%,#a7876d,#5a4334 55%,#2b1f1a)}
+.reel .ph::after{content:'foto de vocês';position:absolute;top:5cqw;right:6cqw;font:600 2.6cqw var(--sans);color:#fff9;letter-spacing:.1em;text-transform:uppercase}
+.reel .bx{position:absolute;left:0;right:0;bottom:0;padding:22cqw 6cqw 6cqw;background:linear-gradient(transparent,#2a1838 45%)}
 footer{background:var(--plum);color:#cfc4da;padding:40px 0;font:14px/1.5 var(--sans)}
 </style>
 </head>
 <body>
 
 <nav><div class="w scroll">
-<a href="#diagnostico">Diagnóstico</a><a href="#conceito">Conceito</a><a href="#paleta">Paleta</a><a href="#tipografia">Tipografia</a><a href="#formatos">Formatos</a><a href="#editorias">Editorias</a><a href="#rotina">Rotina</a><a href="#voz">Tom de voz</a><a href="#proximos">Próximos passos</a>
+<a href="#diagnostico">Diagnóstico</a><a href="#feed">Simulação</a><a href="#conceito">Conceito</a><a href="#paleta">Paleta</a><a href="#tipografia">Tipografia</a><a href="#formatos">Formatos</a><a href="#editorias">Editorias</a><a href="#rotina">Rotina</a><a href="#voz">Tom de voz</a><a href="#proximos">Próximos passos</a>
 </div></nav>
 
 <header class="hero"><div class="w">
@@ -164,27 +169,37 @@ footer{background:var(--plum);color:#cfc4da;padding:40px 0;font:14px/1.5 var(--s
 </div></header>
 
 <section id="diagnostico"><div class="w">
- <div class="lab">1 · Diagnóstico</div>
- <h2>Hoje a marca fala como um aviso de evento</h2>
- <p class="lede">Análise feita a partir das quatro peças mais recentes que estão no repositório (aula "Como educar filhos emocionalmente saudáveis"). O perfil do Instagram não pôde ser lido diretamente; vale confirmar estes pontos com o feed completo.</p>
+ <div class="lab">1 · Diagnóstico do perfil</div>
+ <h2>As ideias já vão à raiz. A embalagem ainda não.</h2>
+ <p class="lede">Feito a partir das capturas do feed de @oficinadasemocoes12 (726 publicações, 33,6 mil seguidores). As melhores frases do perfil já são de revista: "A birra não é o problema", "O seu filho é reflexo daquilo que você esconde debaixo do tapete", "Quem te ensinou a sentir?". O que falta é um sistema que as faça parecer publicação, e não anúncio.</p>
  <div class="two">
   <ul class="obs">
-   <li><strong>Visual de anúncio, não de conteúdo</strong>Fundo marinho, amarelo vibrante, selo "É AMANHÔ e caixa-alta pesada: funciona para urgência, mas lê como promoção. Autoridade pede calma e espaço.</li>
-   <li><strong>Tudo grita ao mesmo tempo</strong>Título, data, horário e CTA têm peso parecido. Não há hierarquia de leitura, então nada convida a parar e ler.</li>
-   <li><strong>As cinco cores estão decorando, não significando</strong>A faixa colorida no rodapé é bonita, mas não diz nada. É o ativo mais forte da marca e pode virar sistema.</li>
-   <li><strong>O logo é lúdico, o público é adulto</strong>As carinhas e a letra manuscrita falam com a criança. Na revista, o logo vira assinatura discreta e quem fala com os pais é o título.</li>
-   <li><strong>O conteúdo fica no "o quê", não no "porquê"</strong>As peças anunciam a aula; não mostram o pensamento por trás dela. O que gera autoridade é a ideia publicada todos os dias, não o convite.</li>
+   <li><strong>Seis linguagens visuais no mesmo feed</strong>Reels com legenda condensada amarela e emojis, citações em marinho com Poppins, fundos chapados vermelho, amarelo e roxo, a série clara "Educação emocional não é luxo. É base.", imagens geradas por IA (família com monstrinhos, avós à mesa) e as peças do MaPa e da Feira do Livro com outra marca. Quem rola o feed não reconhece um padrão.</li>
+   <li><strong>Tom de urgência</strong>Caixa-alta, "!!!", "NUNCA TRAZ!", "NORMAL!", selos e emojis no título. Desperta atenção, mas não autoridade: o pai sente que está a ver um anúncio, não a ler um especialista.</li>
+   <li><strong>Promoção demais na grelha</strong>Imersão, webinar, aula, MaPa ao vivo, evento no KropCafé: quase metade das capas visíveis vende algo. A raiz do problema aparece, mas fica entre convites.</li>
+   <li><strong>Os Reels não têm capa</strong>A capa é um frame do vídeo com legenda grande por cima. Num feed de revista, a capa do Reels é a página que fica.</li>
+   <li><strong>Português de Portugal e do Brasil misturados</strong>"teu", "miúdos", "acalma-te" ao lado de "você" e "seu filho". Dá para atender os dois públicos, mas com uma regra clara por peça.</li>
+   <li><strong>O que já funciona</strong>A série clara com rubricas ("O que diz a ciência", "Alfabetização emocional", "A mesma cena, duas respostas", "Antes e depois") é a semente da revista: tem editoria, tem dado, tem fonte. A proposta parte dela.</li>
   </ul>
   <div class="cmp">
    <div><span>Hoje</span><span>Revista das Emoções</span></div>
-   <div><b>Poppins em caixa-alta</b><b>Serifa Bodoni + texto Newsreader</b></div>
-   <div><b>Marinho + amarelo neon</b><b>Papel, ameixa profunda e cores das emoções suavizadas</b></div>
-   <div><b>Selos, pílulas, ícones</b><b>Fio, fólio, capitular, número da edição</b></div>
-   <div><b>Urgência ("É hoje!!!")</b><b>Ritual ("Edição de hoje")</b></div>
-   <div><b>Promove a aula</b><b>Publica a ideia; a aula vira consequência</b></div>
-   <div><b>Cada post é avulso</b><b>Cada post pertence a uma editoria</b></div>
+   <div><b>Poppins e legenda condensada, em caixa-alta</b><b>Serifa Bodoni nos títulos, Newsreader no texto</b></div>
+   <div><b>Marinho, amarelo, vermelho e roxo em fundo cheio</b><b>Papel e ameixa; as cores das emoções só como marca da editoria</b></div>
+   <div><b>Selos, pílulas, emojis, setas</b><b>Fio, fólio, capitular, número da edição</b></div>
+   <div><b>"É hoje!!!" e "NUNCA TRAZ!"</b><b>"Edição de hoje" e manchete com virada</b></div>
+   <div><b>Rubricas só na série clara</b><b>Cinco editorias fixas em todas as peças</b></div>
+   <div><b>Imagens de IA e frames de vídeo</b><b>Fotografia real de vocês, tratada em tons quentes, com capa de Reels padrão</b></div>
+   <div><b>Assinatura "Amanda Martinelli · Oficina" em letra miúda</b><b>Assinatura de colunista: "Por Amanda Martinelli", "Por Lucas Martinelli"</b></div>
+   <div><b>Destaques com ícones diferentes</b><b>Destaques como "seções" da revista, todos no mesmo estilo</b></div>
   </div>
  </div>
+</div></section>
+
+<section id="feed"><div class="w">
+ <div class="lab">Simulação</div>
+ <h2>Como a grelha passa a parecer</h2>
+ <p class="lede">Nove edições seguidas, alternando capa clara, capa ameixa, citação, matéria e capa de Reels. O ritmo claro e escuro e a cor da editoria fazem o feed parecer uma coleção.</p>
+ <div class="grid9" id="grid9"></div>
 </div></section>
 
 <section id="conceito"><div class="w">
@@ -231,7 +246,7 @@ footer{background:var(--plum);color:#cfc4da;padding:40px 0;font:14px/1.5 var(--s
    <li><b>Capitular</b><br>Primeira letra do texto grande, na cor da editoria.</li>
    <li><b>Cinco pontos</b><br>As carinhas do logo viram cinco pontos coloridos; o da editoria do dia fica cheio.</li>
    <li><b>Logo</b><br>Só na última lâmina e pequeno, como assinatura de editora.</li>
-   <li><b>Fotografia</b><br>Quando houver, em tons quentes e sem pose: mãos, um olhar, uma mochila no chão. Nada de banco de imagem sorridente.</li>
+   <li><b>Fotografia</b><br>Vocês dois, reais, em tons quentes e luz natural, como já aparecem nos Reels. Sem imagens geradas por IA nem banco de imagem.</li><li><b>Destaques</b><br>Viram seções da revista: Sobre nós, Aulas e imersões, Palestras, Na imprensa, Livros. Capas em papel com o nome em Bodoni.</li>
   </ul>
  </div>
 </div></section>
@@ -262,8 +277,8 @@ footer{background:var(--plum);color:#cfc4da;padding:40px 0;font:14px/1.5 var(--s
  <div class="lab">8 · Tom de voz</div>
  <h2>Desperta sem culpar</h2>
  <div class="vo">
-  <div><h3>Fazemos</h3><ul><li>Manchetes curtas, com uma virada: "A birra não é o problema. É o recado."</li><li>Nomear a origem: história familiar, padrões herdados, o que a criança está tentando resolver.</li><li>Falar com o adulto de igual para igual, com calma.</li><li>Terminar com uma pergunta para o pai responder para si mesmo.</li></ul></div>
-  <div><h3>Evitamos</h3><ul><li>Pontos de exclamação em série, caixa-alta e emojis no título.</li><li>Listas de "5 dicas rápidas" sem explicar o porquê.</li><li>Culpa ("você está traumatizando o seu filho").</li><li>Promoção em toda peça: a aula entra em 1 de cada 7 edições.</li></ul></div>
+  <div><h3>Fazemos</h3><ul><li>Manchetes curtas, com uma virada: "A birra não é o problema. É o recado."</li><li>Nomear a origem: história familiar, padrões herdados, o que a criança está tentando resolver.</li><li>Falar com o adulto de igual para igual, com calma.</li><li>Terminar com uma pergunta para o pai responder para si mesmo.</li><li>Uma regra de idioma: o texto da peça segue o público principal (Portugal ou Brasil), sem misturar "teu" e "seu".</li></ul></div>
+  <div><h3>Evitamos</h3><ul><li>Pontos de exclamação em série, caixa-alta e emojis no título.</li><li>Listas de "5 dicas rápidas" sem explicar o porquê.</li><li>Culpa ("você está traumatizando o seu filho").</li><li>Promoção em toda peça: imersão, aula e MaPa entram em 1 de cada 7 edições, na Carta aos pais.</li><li>Imagens geradas por IA: a autoridade vem de rostos reais.</li></ul></div>
  </div>
  <div class="ex" id="ex"></div>
 </div></section>
@@ -275,7 +290,7 @@ footer{background:var(--plum);color:#cfc4da;padding:40px 0;font:14px/1.5 var(--s
   <li><b>Validar a direção</b>Escolher entre esta paleta e uma variação só com ameixa e papel, e aprovar o nome "Revista das Emoções".</li>
   <li><b>Templates</b>Montar os modelos de capa, matéria, citação, story e capa de reels no Canva, para a equipe preencher.</li>
   <li><b>Primeiras 14 edições</b>Escrever duas semanas de pautas nas cinco editorias antes de lançar, para manter o ritmo.</li>
-  <li><b>Virada do feed</b>Lançar com uma "Edição Nº 001 · Carta aos pais" apresentando a revista e o que muda.</li>
+  <li><b>Virada do feed</b>Lançar com uma "Edição Nº 001 · Carta aos pais" apresentando a revista e o que muda, e arquivar ou reorganizar os destaques no mesmo estilo.</li>
  </ol>
 </div></section>
 
@@ -324,6 +339,23 @@ const items=[
  ['Citação','Para salvar e compartilhar. Uma frase, muito espaço, a cor da editoria só nas aspas.',quote({bg:'#2a1838',c:C.afeto,a:'afeto',q:'Os filhos não precisam de pais perfeitos. Precisam de pais que se perguntem de onde vem o que sentem.',by:'Espelho · Nº 050'})],
  ['Story "Leitura do dia"','Chamada diária que leva ao post do feed e cria o hábito.',story({c:C.raiva,a:'raiva',n:'051',ed:'Na prática',h:'O que dizer no lugar de "não foi nada"',dek:'Três frases que validam sem dramatizar.'})]
 ];
+
+const reel=(o)=>`<div class="mk reel" style="color:#f4efe7"><div class="ph"></div><div class="bx">
+ <div class="kick" style="color:${o.kc}">${o.ed} · Nº ${o.n}</div>
+ <div style="font-family:var(--serif);font-size:9.4cqw;line-height:1.02">${o.h}</div>
+ <div style="font:600 2.8cqw var(--sans);letter-spacing:.12em;text-transform:uppercase;margin-top:4cqw;opacity:.8">Por ${o.by}</div></div></div>`;
+const G=[
+ cover({bg:'#f4efe7',fg:'#1c1726',c:C.raiz,a:'raiz',n:'052',ed:'A Raiz',h:'Quem te <em>ensinou</em> a sentir?'}),
+ reel({kc:'#9cc0df',ed:'Por trás do comportamento',n:'053',h:'Ele explode por "nada". <em>Nada tem nome.</em>',by:'Amanda Martinelli'}),
+ quote({bg:'#2a1838',c:C.afeto,a:'afeto',q:'Antes de pedir calma a uma criança, ofereça a sua.',by:'Espelho · Nº 054'}),
+ article({c:C.raiva,a:'raiva',n:'055',ed:'Na prática',h:'A mesma cena, duas respostas',dek:'"Não quero ir para a escola." O que fecha e o que abre a conversa.',bd:'A primeira resposta encerra o assunto e a angústia aumenta. A segunda abre espaço: o que te preocupa mais na segunda-feira?'}),
+ cover({bg:'#2a1838',fg:'#f4efe7',c:C.alegria,kc:'#e9c35a',a:'alegria',n:'056',ed:'Carta aos pais',h:'Pais que sabem <em>pedir desculpa</em>'}),
+ reel({kc:'#e7a6c3',ed:'Espelho',n:'057',h:'Prometeu que não ia gritar. <em>E gritou.</em>',by:'Lucas Martinelli'}),
+ article({c:C.medo,a:'medo',n:'058',ed:'O que diz a ciência',h:'Não é teimosia. É construção.',dek:'O córtex pré-frontal leva cerca de 25 anos a amadurecer.',bd:'A área que faz a gestão dos impulsos é a última a ficar pronta. Pedir autocontrole a uma criança de seis anos é pedir o que ela ainda não tem: ela precisa do nosso emprestado.'}),
+ cover({bg:'#f4efe7',fg:'#1c1726',c:C.medo,a:'medo',n:'059',ed:'Por trás do comportamento',h:'A birra não é o problema. <em>É o recado.</em>'}),
+ quote({bg:'#6d3f7c',c:'#e9c35a',a:'raiz',q:'O seu filho é reflexo daquilo que você esconde debaixo do tapete.',by:'A Raiz · Nº 060'})
+];
+document.getElementById('grid9').innerHTML=G.join('');
 document.getElementById('gal').innerHTML=items.map(([t,d,h])=>`<figure>${h}<figcaption>${t}<span>${d}</span></figcaption></figure>`).join('');
 const gal=document.getElementById('gal');
 const step=d=>{const f=gal.querySelector('figure');gal.scrollBy({left:d*(f.offsetWidth+28),behavior:'smooth'})};
@@ -335,10 +367,10 @@ const P=[['raiz','A Raiz','#6D3F7C · antes #874A97'],['medo','Por trás do comp
 document.getElementById('pal').innerHTML=P.map(([k,n,h])=>`<div style="background:${C[k]};${k==='alegria'?'color:#2a1838':''}">${n}<span>${h}</span></div>`).join('');
 
 const E=[
- ['raiz','A Raiz','A origem dos padrões: história familiar, o que se herda sem perceber, o que se repete.',['Você grita porque um dia ninguém te ouviu','Herança emocional: o que passa de pais para filhos sem ninguém dizer','"Na minha época era assim e eu sobrevivi"']],
- ['medo','Por trás do comportamento','O que a criança está tentando resolver com aquilo que faz.',['A birra não é o problema. É o recado.','Filho que mente: medo de quê?','A criança ansiosa numa casa com pressa']],
- ['afeto','Espelho','As emoções dos próprios pais: cansaço, culpa, raiva, comparação.',['A culpa que você sente não educa ninguém','Quando o seu filho te irrita, o que ele está tocando?','Pais esgotados não conseguem acolher']],
- ['raiva','Na prática','Ferramentas e frases concretas, sempre explicando o porquê.',['O que dizer no lugar de "não foi nada"','Como nomear uma emoção em 3 passos','Limite com afeto: o roteiro de 30 segundos']],
+ ['raiz','A Raiz','A origem dos padrões: história familiar, o que se herda sem perceber, o que se repete.',['Quem te ensinou a sentir?','Você repete os padrões dos seus pais?','Herança emocional: o que passa de pais para filhos sem ninguém dizer']],
+ ['medo','Por trás do comportamento','O que a criança está tentando resolver com aquilo que faz.',['A birra não é o problema. É o recado.','Seu filho tem medo de errar? Talvez o problema não seja dele.','Ele explode por "nada". Esse nada tem nome.']],
+ ['afeto','Espelho','As emoções dos próprios pais: cansaço, culpa, raiva, comparação.',['Prometeu que não ia gritar. E gritou?','Você cuida de todos. E quem cuida de você?','Pai, mãe: vocês também estão esgotados?']],
+ ['raiva','Na prática','Ferramentas e frases concretas, sempre explicando o porquê. Aqui entram também as rubricas "O que diz a ciência" e "Alfabetização emocional" da série atual.',['A mesma cena, duas respostas','O que dizer no lugar de "acalma-te"','Dar limites é amar: o roteiro de 30 segundos']],
  ['alegria','Carta aos pais','Texto reflexivo e pessoal da Oficina, uma vez por semana. É onde a aula e os serviços entram com naturalidade.',['Carta a quem perdeu a paciência hoje','O que aprendemos com 100 famílias este ano','Convite: aula para pais, edição de janeiro']]
 ];
 document.getElementById('eds').innerHTML=E.map(([k,n,w,l])=>`<div class="ed" style="background:${C[k]};${k==='alegria'?'color:#2a1838':''}"><h3>${n}</h3><p class="what">${w}</p><ol>${l.map(x=>`<li>${x}</li>`).join('')}</ol></div>`).join('');
@@ -346,7 +378,7 @@ document.getElementById('eds').innerHTML=E.map(([k,n,w,l])=>`<div class="ed" sty
 const W=[['Segunda','raiz','A Raiz','Carrossel longo: um padrão herdado'],['Terça','medo','Por trás do comportamento','Carrossel: um comportamento decifrado'],['Quarta','afeto','Espelho','Citação + legenda longa'],['Quinta','raiva','Na prática','Carrossel com roteiro ou frases'],['Sexta','medo','Por trás do comportamento','Reels: pai ou mãe lendo a manchete'],['Sábado','afeto','Espelho','Citação para salvar'],['Domingo','alegria','Carta aos pais','Texto reflexivo; convite quando houver aula']];
 document.getElementById('wk').innerHTML=W.map(([d,k,n,t])=>`<div><span class="d">${d}</span><span class="f"><i style="background:${C[k]}"></i>${n}</span><span class="t">${t}</span></div>`).join('');
 
-const X=[['COMO EDUCAR FILHOS EMOCIONALMENTE SAUDÁVEIS!!!','Filhos emocionalmente saudáveis começam pelos pais'],['5 dicas para acabar com a birra 😱','A birra não é o problema. É o recado.'],['É HOJE!!! Aula gratuita 💛','Carta aos pais: hoje à noite, uma conversa sobre o que vocês sentem']];
+const X=[['FALTA UM ITEM QUE A LISTA DA ESCOLA NUNCA TRAZ!','A lista da escola esqueceu uma coisa: a emoção'],['QUE GERAÇÃO É ESSA? 🤯 E POR QUE OS PAIS ESTÃO PERDIDOS?','Não é esta geração que está perdida. É o mapa que mudou.'],['É HOJE!!! Aula gratuita 💛','Carta aos pais: hoje à noite, uma conversa sobre o que vocês sentem']];
 document.getElementById('ex').innerHTML=X.map(([a,b])=>`<div><p>${a}</p><p>${b}</p></div>`).join('');
 }
 </script>
