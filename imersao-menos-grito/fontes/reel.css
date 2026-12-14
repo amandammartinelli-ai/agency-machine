@@ -1,0 +1,10 @@
+body{width:1080px;height:1920px}
+.sc{position:absolute;inset:0;opacity:0;overflow:hidden}
+.ph{position:absolute;inset:-60px;background-size:cover;background-position:center;will-change:transform}
+.ctr{position:absolute;left:80px;right:80px;top:50%;transform:translateY(-50%);text-align:center}
+.lab{font-weight:800;font-size:40px;color:var(--pink);letter-spacing:6px;margin-bottom:26px}
+.say{font-weight:800;line-height:1.05;letter-spacing:-1px}
+.boom{font-weight:900;color:var(--y);text-shadow:12px 12px 0 var(--red);letter-spacing:-6px;line-height:.9}
+.shade{position:absolute;inset:0}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:50;pointer-events:none}
+.w{display:inline-block;opacity:0}
