@@ -11,6 +11,7 @@ Inscrição: https://www.oficinadasemocoes.pt/imersao-pagamento
 | 03-contagem-feed | Escalada tipográfica 1× → 5× → AAAAH!! → “E se eles te ouvissem à primeira?” | 4:5 |
 | 04-antes-depois-feed / story | MENOS GRITO (mãe a gritar) × MAIS CONVERSA (mãe ao nível do filho) | 4:5 / 9:16 |
 | 05-info-story | Story informativo com todos os dados, para usar com o sticker de link | 9:16 |
+| 06-sobrecarga-story | Frase: "Nem sempre o grito começa no comportamento da criança. Às vezes, começa na sobrecarga emocional do adulto." | 9:16 |
 
 ## Reels (`videos/`, 1080×1920, com áudio)
 - **reel1-a-escalada.mp4** (22s): “Calça os sapatos, por favor” → … → “EU NÃO VOU REPETIR!!” → grito → silêncio “…e eles nem levantaram os olhos” → sala → “E se eles te ouvissem à primeira?” → cartão final.
