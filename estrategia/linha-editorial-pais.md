@@ -3,48 +3,96 @@
 
 Dezembro 2026 · Referências modeladas: @daphneducar, @leofraimanoficial, @opee_educacao
 
-> **Nota sobre as fontes.** O acesso automático aos feeds do Instagram foi bloqueado nesta sessão, e o conector Apify não conectou. Por isso esta análise se baseia no posicionamento público dos três (livros, métodos, programas, entrevistas e matérias) e não na leitura post a post. As métricas de formato (quais Reels performam, frequência, ganchos exatos) ainda precisam ser validadas no feed. Veja o item 9.
+> **Fontes.** Esta análise usa os prints dos três feeds (cerca de 36 posts mais recentes de cada um, bio e destaques) e o posicionamento público de cada referência (livros, métodos, entrevistas). Os prints mostram formato, capa e tema. Não mostram números de views ou engajamento por post.
 
 ---
 
-## 1. O que cada referência faz bem (e o que vale modelar)
+## 1. O que o feed de cada um mostra (e o que vale modelar)
 
-### Dáphne Ducar: a ciência traduzida para a mãe real
-- **Autoridade:** pedagoga, especialista em neurociência, inteligência emocional e mindfulness, cerca de 20 anos trabalhando com mães, mãe de três filhas. Ela soma credencial técnica e experiência vivida.
-- **Público:** mães. Os temas são práticos: birras, desafios, enfrentamento, adolescência.
-- **Produto:** o **Método MIE**, com nome próprio, entregue numa **comunidade paga** (recorrência, não curso avulso).
-- **Para modelar:**
-  1. **Método com nome.** A Oficina precisa nomear o seu caminho (sugestão no item 6).
-  2. **Explicar o cérebro em linguagem simples.** Por exemplo: "na birra o cérebro racional está desligado; ainda não adianta explicar".
-  3. **A especialista que também é mãe.** Ela fala de dentro da casa, não só do consultório.
+### Visão geral
+| | @daphneducar | @leofraimanoficial | @opee_educacao |
+|---|---|---|---|
+| Seguidores / posts | 2,3 mi / 3.385 | 2,4 mi / 2.809 | 79,3 mil / 2.168 |
+| Rosto | Daphne Lucchesi, mãe | Leo Fraiman, psicoterapeuta | marca (Leo aparece em alguns posts) |
+| Público principal | **mães**, foco em pré-adolescentes e adolescentes | pais e mães, casal, família | **educadores e escolas** |
+| Formato dominante | Reels (~90%): experimentos, animação, react, quadrinhos | Reels (~85%): fala para a câmera em cenário fixo, react, palestra | estáticos e carrosséis: eventos, datas, dados |
+| Produto na bio | **Desafio** "Adolescência SEM REVOLTA" | atendimento clínico + cursos | metodologia para escolas (Jornada Socioemocional) |
 
-### Leo Fraiman: autoridade, firmeza e a frase que incomoda
-- **Autoridade:** psicoterapeuta com 33 anos de clínica, autor de livros (*A Síndrome do Imperador*, *Meu filho chegou à adolescência, e agora?*, *Projeto de Vida*), criador da metodologia OPEE e com cerca de 2 milhões de seguidores.
-- **A grande ideia:** **autoridade com afeto.** Nem autoritário, nem permissivo. Ele devolve a responsabilidade aos pais sem humilhá-los.
-- **Frases-assinatura que viram post:** "Não são os adolescentes que não têm limites, são os pais." "Não seja amigo do seu filho, seja pai." "Estamos criando pequenos imperadores?"
-- **Funil:** conteúdo gratuito → lives → cursos para famílias ("Como formar filhos felizes e bem-sucedidos") e programas para escolas e empresas.
-- **Para modelar:**
-  1. **A frase de confronto respeitoso.** Ela gera consciência e compartilhamento.
-  2. **Falar do futuro do filho** (autoestima, projeto de vida, adulto que ele vai ser). É isso que move o pai que paga.
-  3. **Livro ou material próprio como selo de autoridade.**
+**A primeira lição já está nos números:** os dois perfis pessoais têm cerca de 30 vezes o alcance do perfil institucional, com o mesmo conteúdo de base. Pais seguem **pessoas**, não marcas. A Oficina precisa de um rosto.
 
-### OPEE Educação: a instituição por trás do especialista
-- **Autoridade institucional:** mais de 1.500 escolas parceiras, parceria com a FTD, base teórica declarada (a logoterapia de Viktor Frankl) e **pesquisa própria**: o *Estudo OPEE 2022* ouviu 1.505 educadores.
-- **Conteúdo:** guias gratuitos em PDF (ex.: "Caminhos para a superação") e lives para famílias.
-- **Para modelar:**
-  1. **Dados próprios.** Uma pesquisa com os pais da Oficina vira conteúdo e pauta de imprensa.
-  2. **Guia gratuito como isca** (download por palavra-chave na DM).
-  3. **Base teórica declarada.** Dizer de onde vem o método aumenta a confiança.
-  4. **Canal escolas (B2B)** como segunda avenida de crescimento.
+### @daphneducar: a emoção que se vê
+**O que aparece no feed**
+- **Experimentos visuais com objetos (a marca registrada dela).** Ela torna visível o que é invisível:
+  - palitos de fósforo ("Você não fez nada direito");
+  - garrafas rotuladas *confiança, admiração, respeito*;
+  - um pote cheio de rótulos de xingamentos (*burro, teimoso, preguiçoso, chato…*);
+  - papel higiênico absorvendo líquido colorido ("Criei humanos");
+  - copos com água e açúcar;
+  - uma boneca de pano entre potes de água ("para ser a mãe que você sempre sonhou em ser").
+- **Animação 3D estilo cinema** com cenas de mãe e filho em conflito: mãe gritando, mãe "em chamas" ("Antes de responder com raiva, respire e lembre-se do amor").
+- **Quadrinhos de diálogo do dia a dia,** em que o pai se reconhece: "Guarda a mochila, filho." / "Tá." (repetido quatro vezes); "Deu nove horas. Celular na cozinha." / "Tá."; "Mãe, posso te contar uma coisa?".
+- **React a vídeos virais,** com o vídeo em cima e ela comentando embaixo: "Se isso não fosse filmado ninguém acreditaria", "O desabafo de um filho de 11 anos". As crianças aparecem desfocadas.
+- **Fala crua para a câmera,** em casa, às vezes com as filhas.
+- **Série sazonal:** "Dia 1 até o Natal" (calendário do Advento).
+- **Ganchos em forma de alerta ou de virada:** "Cuidado para não dar ao seu filho o que você gostaria de esquecer", "Seu filho fez algo errado. E se ele também estiver precisando de ajuda?", "Nunca mais faça isso!".
 
-### O padrão comum aos três
-| Elemento | Dáphne | Leo | OPEE | **Oficina das Emoções** |
+**Funil:** a bio tem um único foco: **um desafio pago** ("Adolescência SEM REVOLTA"). Nos destaques estão *Desafio 7 dias SEM SURTAR*, *Alunas do Desafio / Resultados*, *Perguntas*, *Dicas de livros*, *Irmãos* e *TDAH*.
+
+**Para modelar:**
+1. **A metáfora visual física.** É o formato perfeito para "raiz × sintoma": mostrar o que está por baixo. A Oficina pode ter **a sua** metáfora, ligada ao nome: raízes, terra, planta, vaso (ver item 5).
+2. **Diálogos de reconhecimento** ("Tá."). Fazem o pai rir de si mesmo e compartilhar.
+3. **Desafio curto como produto de entrada,** com destaque de resultados das participantes.
+4. **Destaques por tema de dor** (Irmãos, TDAH, Perguntas). Funcionam como uma "biblioteca".
+
+> ⚠️ Não copiar a estética de animação 3D dela, que é praticamente uma assinatura visual, nem usar crianças identificáveis em react. Se usarmos IA para animar, devemos sinalizar isso.
+
+### @leofraimanoficial: autoridade em cenário fixo
+**O que aparece no feed**
+- **Fala para a câmera num cenário de marca:** estante de livros, camisa azul, luz quente. Ele aparece igual em dezenas de vídeos, e o grid vira uma "parede de autoridade". A legenda é queimada no vídeo, com uma palavra em destaque.
+- **Série nomeada e numerada:** **"Momento Café com Leo Fraiman"** (episódios #01, #13, #14), sempre com a mesma capa.
+- **Capa com frase-tese em letras condensadas grandes,** em ciano e branco:
+  - "Seu filho não precisa de uma vida sem frustração";
+  - "Pare de ser escrava dentro da sua própria casa!";
+  - "Limites com amor";
+  - "A toxidade das redes sociais para os filhos";
+  - "Distração nas crianças modernas";
+  - "Você fala assim com seu filho?";
+  - "O tempo sempre passa".
+- **Listas práticas:** "Ensine seu filho:" estudar mesmo sem vontade / arrumar a cama / cumprir a palavra / fazer o que precisa ser feito.
+- **React em tela dividida** ("Seu filho é hóspede", "Eu queria saber") e **trechos de palestras e entrevistas,** com plateia e microfone.
+- **Temas além dos filhos:** o casal ("para o seu cônjuge"), o sono, a sobrecarga da mãe, a atualidade (GTA VI, IA: "Pergunte à IA: por que eu estou vivo?").
+- **Post fixado de boas-vindas:** "Você é novo(a) por aqui? Então assista esse vídeo."
+
+**Funil e prova:** a bio diz "Cuidando de famílias, transformando vidas", com WhatsApp para agendar atendimento, autoria da OPEE e cursos. Os destaques são **uma vitrine de autoridade**: *Conquistas, Clínica, OPEE, Leo na ONU, Livros, Entrevistas, Palestras*. No feed aparece também o selo de prêmio ("Embaixador da Educação").
+
+**Para modelar:**
+1. **Cenário fixo de gravação.** Um canto da Oficina sempre igual (cor, objeto-símbolo) cria reconhecimento imediato no feed.
+2. **Uma série nomeada, com capa padrão e número de episódio.**
+3. **A frase-tese na capa:** a capa já é o conteúdo.
+4. **Destaques como currículo** (formação, imprensa, palestras, escolas parceiras).
+5. **Vídeo fixado para quem chega.**
+
+### @opee_educacao: o braço institucional
+**O que aparece no feed:** promoção recorrente de evento (**Jornada Socioemocional OPEE 2027,** em muitos posts), "OPEE Wrapped 2026" (retrospectiva do ano), **datas comemorativas** (Dia da Família, da Gentileza, do Diretor, do Livro, Consciência Negra) e **dados** ("Quase 3 em cada 10 adolescentes dizem se sentir tristes na maior parte do tempo"). Também tem um **podcast** (OPEEcast), posts que puxam conversa ("Cansou de quê essa semana?", "Lembretes gentis para a semana", "Qual carta a sua turma precisa hoje?") e trechos do Leo ("O bullying não começa na escola"). A bio é toda feita de prova: "A 1ª metodologia de Educação Socioemocional do Brasil · +2 milhões de alunos · +1.800 escolas".
+
+**Para modelar:**
+1. **A bio feita de números.**
+2. **Um post com dado e fonte** por mês.
+3. **Datas comemorativas** como pauta de apoio, sem que virem o centro do feed.
+4. **Um evento anual com nome** (a "Jornada"), que pode virar a "aula mensal" da Oficina.
+5. **A retrospectiva do ano** (Wrapped).
+
+> O que **não** modelar: o feed institucional, carregado de eventos e peças com logos de parceiros, tem alcance baixo. Serve para o B2B (escolas), não para conquistar pais.
+
+### O padrão comum
+| Elemento | Daphne | Leo | OPEE | **Oficina das Emoções** |
 |---|---|---|---|---|
-| Método com nome | MIE | OPEE | OPEE | **a criar** |
-| Prova numérica | 20 anos | 33 anos, 2 mi | 1.500 escolas, estudo | **levantar** |
-| Fala com quem paga | mães | pais | escolas e pais | **pais** ✔ |
-| Produto recorrente | comunidade | cursos | programa anual | programas ✔ |
-| Material gratuito de autoridade | — | livros | guias e estudo | aula para pais ✔ |
+| Rosto humano constante | ✔ | ✔ | parcial | **definir** |
+| Formato-assinatura | experimentos com objetos | cenário fixo + frase na capa | dado + data | **experimento da raiz** (proposta) |
+| Série nomeada | Advento, Desafio | Momento Café | OPEEcast, Jornada | **criar** |
+| Produto de entrada | Desafio pago | atendimento e cursos | Jornada | aula para pais ✔ + **desafio** |
+| Prova na bio e nos destaques | resultados das alunas | Conquistas, Livros, ONU | +2 mi alunos, +1.800 escolas | **levantar** |
+| Fala com quem paga | mães | pais e mães | escolas | **pais** ✔ |
 
 ---
 
@@ -55,7 +103,7 @@ Dezembro 2026 · Referências modeladas: @daphneducar, @leofraimanoficial, @opee
 **Promessa:** ajudar pais a entenderem o que está **por trás** do comportamento dos filhos (e de si mesmos) para educarem crianças emocionalmente saudáveis, que viram adultos seguros.
 
 **Território (o que nos diferencia):**
-- O Leo fala de **limite**, a Dáphne fala de **cérebro e regulação**. A Oficina fala da **raiz emocional**: o que a criança sente, o que o pai sente e como as duas coisas se conectam.
+- O Leo fala de **limite e autoridade**. A Daphne fala da **relação mãe-filho**, sobretudo na adolescência, com muita emoção visual. A Oficina fala da **raiz emocional**: o que a criança sente, o que o pai sente e como as duas coisas se conectam.
 - Trabalhamos **com a criança e com os pais** (os dois lados da relação). É raro, e é argumento de venda.
 - Somos **Brasil + Portugal**, o que nos dá uma comunidade lusófona e horários duplos (já fazemos isso nas aulas).
 
@@ -107,7 +155,7 @@ O filho aprende a regular-se "emprestando" a regulação do adulto.
 - Dizer não sem culpa e sem gritar.
 - Consequência, castigo e recompensa: o que cada um ensina de verdade.
 
-### Pilar 4 · O cérebro e as fases (15%) — *a linha Dáphne, ciência traduzida*
+### Pilar 4 · O cérebro e as fases (15%) — *a linha Daphne, ciência que se vê*
 - O que acontece no cérebro numa birra (cérebro de cima × cérebro de baixo).
 - Por que explicar na hora da crise não funciona.
 - O que esperar emocionalmente aos 2, 5, 8, 12 e 15 anos.
@@ -128,32 +176,49 @@ O filho aprende a regular-se "emprestando" a regulação do adulto.
 
 ## 5. Formatos e cadência
 
-**Cadência mínima sustentável:** 4 posts no feed por semana + stories diários + 1 live ou aula por mês.
+Os dois perfis que crescem são **quase só Reels**. Carrossel e estático servem de apoio (salvamento e compartilhamento), não para alcance.
 
-| Formato | Uso | Frequência |
-|---|---|---|
-| **Reels "olhos nos olhos"** (talking head, 30–60 s, legenda na tela) | Pilares 1, 2 e 3. É o formato principal de autoridade. | 2x/semana |
-| **Carrossel "Sintoma × Raiz"** (capa com o comportamento; páginas com raiz → o que fazer → frase final) | Pilares 1 e 4. Gera salvamentos e compartilhamentos entre pais. | 1x/semana |
-| **Frase-manifesto** (estático com fundo navy e destaque amarelo, a identidade atual) | Pilares 2 e 3. Gera compartilhamentos. | 1x/semana |
-| **Stories: caixinha "o que acontece aí em casa?"** | Gera pauta real e respostas em vídeo | semanal |
-| **Aula para pais / live mensal** | Topo e meio de funil; já validado com "Como educar filhos emocionalmente saudáveis" | mensal |
-| **Série fixa nomeada** | Cria hábito de consumo | ver abaixo |
+**Cadência mínima sustentável:** 5 Reels + 1 carrossel por semana, stories diários e 1 aula ou live por mês.
 
-**Séries fixas sugeridas**
-- **"Não é birra, é…"** (segunda-feira): um comportamento por semana.
+| Formato | Inspirado em | Uso | Frequência |
+|---|---|---|---|
+| **Reels "olhos nos olhos" em cenário fixo** (fala para a câmera, 30–60 s, legenda queimada com uma palavra em destaque) | Leo | Pilares 2, 3 e 5. A base da autoridade. | 2x/semana |
+| **Experimento da Raiz** (metáfora física, ver abaixo) | Daphne | Pilares 1 e 2. O formato-assinatura da Oficina. | 1x/semana |
+| **Diálogo de reconhecimento** (quadrinho ou encenação curta: "Guarda o tênis." / "Já vou.") que termina com "o que está por trás disso" | Daphne | Pilar 1. Humor e compartilhamento. | 1x/semana |
+| **React com olhar de raiz** (tela dividida: vídeo viral em cima, especialista embaixo) | Daphne e Leo | Pilares 1 e 4. Alcance. Crianças sempre desfocadas. | 1x/semana |
+| **Carrossel "Sintoma × Raiz"** ou **lista "Ensine seu filho:"** | Leo e OPEE | Pilares 1 e 4. Salvamentos. | 1x/semana |
+| **Post com dado e fonte** ("3 em cada 10…") | OPEE | Pilar 5. Autoridade. | 1x/mês |
+| **Stories: caixinha + "Cansou de quê essa semana?"** | OPEE e Daphne | Pauta real e relação com o público | semanal |
+| **Aula para pais mensal**, com nome fixo | OPEE (Jornada) | Topo e meio de funil | mensal |
+
+### O formato-assinatura: "Experimento da Raiz"
+A Daphne ficou conhecida por tornar visível a emoção (fósforos, potes, garrafas rotuladas). A Oficina precisa de **uma metáfora própria e coerente com o nome**, e não de uma cópia dos objetos dela. A proposta é **planta, raiz e terra**:
+- Duas mudas iguais com folhas murchas: numa delas cuidamos só das folhas, na outra cuidamos da raiz. ("Você corrige o comportamento. Mas o que está regando a raiz?")
+- Um vaso de vidro com as raízes à mostra e etiquetas nas raízes (*medo, ciúme, cansaço, falta de conexão*), com o "sintoma" na folha (*birra, mentira, agressividade*).
+- Terra compactada × terra fofa: a casa onde só tem bronca × a casa onde tem escuta.
+- Uma muda que a família "planta" na Oficina, filmada ao longo das semanas (série de acompanhamento).
+
+Visual: mesa de madeira clara, vaso de vidro, fundo navy da marca, etiquetas amarelas e rosa. Em pouco tempo, quem vir **um vaso de vidro com raiz** no feed reconhece a Oficina.
+
+### Séries fixas (capa padrão + número de episódio, como o "Momento Café")
+- **"Não é birra, é…" #01, #02…** (segunda-feira): um comportamento por semana, como Reels ou Experimento da Raiz.
 - **"Pergunta de pai"** (quarta-feira): resposta em vídeo a uma pergunta da caixinha.
-- **"Raiz da semana"** (sexta-feira): uma reflexão para o pai sobre si mesmo.
+- **"Raiz da semana"** (sexta-feira): uma reflexão para o pai sobre si mesmo, em vídeo curto ou frase.
+
+### Grid e capas
+- A capa dos Reels é **a frase-tese** em letras grandes (Poppins 800, a fonte atual), branca e amarela sobre a imagem, com no máximo 7 palavras. O Leo prova que a capa já é o conteúdo.
+- O cenário é sempre o mesmo: o mesmo canto, a mesma cor de roupa ou acessório e o vaso da raiz no quadro.
 
 ---
 
 ## 6. Estrutura de autoridade a implementar (o que mais importa da análise)
 
-1. **Nomear o método.** Os três referenciais têm um método com nome (MIE, OPEE). Sugestões:
+1. **Nomear o método.** As referências têm métodos e produtos com nome (OPEE, Desafio "Adolescência sem revolta", Momento Café). Sugestões:
    **Método RAIZ** (Reconhecer, Acolher, Investigar, Zelar), *Caminho da Raiz* ou *Educação de Raiz*. O nome aparece em todo o conteúdo: "no Método RAIZ, o primeiro passo é…".
 2. **Prova numérica.** Levantar e repetir: anos de atuação, famílias e crianças atendidas, turmas, países (BR + PT), formação da equipe.
 3. **Pesquisa própria, modelada no Estudo OPEE.** Um questionário de 10 perguntas aos pais (ex.: "o que mais te tira do sério?", "você grita mais do que gostaria?"). O resultado vira carrossel, Reels, release para a imprensa e abertura da aula. Exemplo: *"Ouvimos 300 pais: 7 em cada 10 dizem gritar mais do que gostariam."*
 4. **Guia gratuito como isca.** Por exemplo, *"Guia da Raiz: 7 comportamentos e o que eles estão dizendo"*, entregue na DM pela palavra-chave **RAIZ**, nos moldes do "escreva EDUCAR" que já usamos.
-5. **Base teórica declarada.** Dizer de onde vem o trabalho (ex.: neurociência do desenvolvimento, teoria do apego, inteligência emocional). Isso dá confiança ao pai que pesquisa antes de comprar.
+5. **Base teórica declarada.** Dizer de onde vem o trabalho (ex.: neurociência do desenvolvimento, teoria do apego, inteligência emocional), como a OPEE faz com a logoterapia de Viktor Frankl. Isso dá confiança ao pai que pesquisa antes de comprar.
 6. **Rosto fixo.** Autoridade no Instagram é pessoal. A fundadora ou especialista da Oficina deve ser o rosto dos Reels "olhos nos olhos", com nome, formação e um mini-currículo no fixado.
 7. **Canal escolas (segunda fase).** A OPEE mostra que escolas compram programas socioemocionais. A Oficina pode oferecer palestra para pais nas escolas, o que gera leads de famílias e um contrato B2B.
 
@@ -162,19 +227,23 @@ O filho aprende a regular-se "emprestando" a regulação do adulto.
 ## 7. Funil de conteúdo para venda
 
 ```
-Reels Sintoma × Raiz  ──►  Seguir / salvar
+Reels / Experimento da Raiz / React  ──►  Seguir / salvar / compartilhar
         │
-Frase-manifesto       ──►  Compartilhar com o parceiro ou parceira (alcance novo)
+Vídeo fixado "Novo por aqui? Comece aqui"  ──►  Entende o método em 60 s
         │
 CTA palavra-chave (RAIZ / EDUCAR)  ──►  DM → Guia gratuito + lista de WhatsApp
         │
-Aula mensal gratuita para pais (Zoom, horários Lisboa/Brasília)
+Desafio curto (ex.: "5 dias para entender a raiz", baixo custo ou gratuito)   ← modelo Daphne
+        │
+Aula mensal gratuita para pais (Zoom, horários Lisboa/Brasília)               ← modelo Jornada OPEE
         │
 Oferta: programa para o filho + programa para os pais (pacote família)
 ```
 
-- **Destaques do perfil:** Comece aqui · Método · Programas · Depoimentos · Aula gratuita · Portugal / Brasil.
-- **Bio:** *"Educação emocional de raiz para crianças e pais 🇧🇷🇵🇹 | Método [nome] | Aula gratuita mensal ↓"*
+- **Desafio como porta de entrada.** A bio da Daphne tem um único link, para um desafio, e um destaque só com resultados das alunas. A Oficina pode ter o seu, por exemplo **"Desafio 5 dias: da reação à raiz"**, com uma tarefa por dia para o pai e um grupo de WhatsApp. Os depoimentos que saírem dele alimentam o destaque *Resultados*.
+- **Destaques do perfil** (a "biblioteca" da Daphne somada ao "currículo" do Leo): Comece aqui · Método · Resultados · Desafio · Perguntas · Birras · Irmãos · Adolescência · Na mídia / Palestras · Escolas.
+- **Bio** (modelo OPEE, feita de números): *"Educação emocional de raiz para crianças e pais 🇧🇷🇵🇹 · Método [nome] · +[X] famílias atendidas · 👇 Desafio / aula gratuita"*
+- **Post fixado:** 1. vídeo "Novo por aqui?"; 2. o Experimento da Raiz mais forte; 3. depoimento de uma família.
 
 ---
 
@@ -188,16 +257,20 @@ Oferta: programa para o filho + programa para os pais (pacote família)
 - "Toda vez que você diz 'engole o choro', seu filho aprende isto:"
 - "Seu filho não precisa de um pai perfeito. Precisa de um pai que repara."
 - "Isso que você chama de manha, a neurociência chama de…"
+- "Cuidado com o que você está regando no seu filho." *(Experimento da Raiz)*
+- "'Guarda o tênis.' 'Já vou.' Se essa conversa acontece aí, assista até o fim." *(diálogo)*
+- "Se isso acontecesse na sua casa, o que você faria? Olha o que está por trás." *(react)*
+- "Seu filho não precisa de [X]. Precisa de [Y]." *(capa-tese, estilo Leo)*
 
 ### Calendário-exemplo (4 semanas)
-| Semana | Seg · Não é birra, é… (Reels) | Qua · Pergunta de pai (Reels) | Qui · Carrossel | Sex · Raiz da semana (frase) |
-|---|---|---|---|---|
-| 1 | Birra aos 3: o cérebro ainda não freia | "Meu filho mente o tempo todo" | Sintoma × Raiz: 5 comportamentos | "Criança regulada nasce de adulto regulado." |
-| 2 | Bater no irmão = ciúme sem palavras | "Devo deixar meu filho chorar?" | O que acontece no cérebro na crise | "Limite é amor com estrutura." |
-| 3 | Grudado na tela: o que ele está evitando sentir? | "Grito e depois me sinto culpada" | Herança emocional: como você foi educado aparece | "Você não precisa ser perfeito, precisa reparar." |
-| 4 | Adolescente no quarto: isolamento ou identidade? | "Pai e mãe educam diferente: e agora?" | Convite: aula para pais do mês | Depoimento de pai/mãe da Oficina |
+| Semana | Seg · Não é birra, é… | Ter · Olhos nos olhos | Qua · Pergunta de pai | Qui · Experimento / diálogo | Sex · Raiz da semana | Sáb · React ou carrossel |
+|---|---|---|---|---|---|---|
+| 1 | Birra aos 3: o cérebro ainda não freia | "Criança regulada nasce de adulto regulado" | "Meu filho mente o tempo todo" | **Experimento:** duas mudas, folha × raiz | "Você não precisa ser perfeito, precisa reparar" | Carrossel: Sintoma × Raiz, 5 comportamentos |
+| 2 | Bater no irmão = ciúme sem palavras | Limite é amor com estrutura | "Devo deixar meu filho chorar?" | **Diálogo:** "Guarda o tênis." / "Já vou." | "O que você sente quando ele chora?" | React com olhar de raiz |
+| 3 | Grudado na tela: o que ele está evitando sentir? | Herança emocional: como você foi educado aparece | "Grito e depois me sinto culpada" | **Experimento:** raízes etiquetadas no vaso de vidro | "Seu filho não é seu projeto, é sua relação" | Post com dado: resultado da pesquisa com pais |
+| 4 | Adolescente no quarto: isolamento ou identidade? | O que está em jogo: o adulto que ele vai ser | "Pai e mãe educam diferente: e agora?" | **Experimento:** terra compactada × terra fofa | Depoimento de família da Oficina | Convite: aula para pais do mês |
 
-### Três roteiros prontos (Reels de 45 s)
+### Quatro roteiros prontos (Reels de 45 s)
 
 **1 · Birra**
 > *Gancho:* "Seu filho de 3 anos se jogou no chão do supermercado. Ele não está te desafiando."
@@ -217,22 +290,32 @@ Oferta: programa para o filho + programa para os pais (pacote família)
 > *Virada:* "Se a verdade custa caro em casa, a mentira vira estratégia de sobrevivência."
 > *Fecho:* "Quer um filho que te conte a verdade? Torne seguro contar. Manda para quem precisa ouvir isso."
 
+**4 · Experimento da Raiz (formato-assinatura)**
+> *Cena:* duas mudas iguais, folhas murchas, num vaso de vidro com a raiz à mostra.
+> *Gancho:* "Esta planta é o seu filho fazendo birra. Olha o que a maioria de nós faz."
+> *Ação 1:* borrifa água só nas folhas ("bronca, castigo, 'para com isso'"). Nada muda.
+> *Ação 2:* rega a terra, junto da raiz ("presença, nome para o que ele sente, um adulto calmo por perto").
+> *Virada:* "O comportamento é a folha. A emoção é a raiz. Quem cuida só da folha passa a vida corrigindo."
+> *Fecho:* "Comenta RAIZ que eu te mando o guia com os 7 comportamentos mais comuns e o que está por trás de cada um."
+
 ---
 
 ## 9. Próximos passos
 
-1. **Validar no feed real.** Com o conector Apify funcionando, ou com prints e exportações dos perfis, levantar os 30 posts de maior engajamento de cada referência: formato, duração, gancho, CTA. Ajustar a proporção dos pilares com base nisso.
-2. **Decidir o nome do método** e o rosto principal dos Reels.
+1. **Medir a performance real.** Os prints mostram formato e tema, mas não views. Anotar views, salvamentos e compartilhamentos dos últimos 30 Reels de cada referência (é só abrir cada Reel) e ajustar a proporção dos formatos.
+2. **Decidir o nome do método, o rosto principal e o cenário fixo de gravação** (incluindo o vaso da raiz).
 3. **Levantar os números de prova** da Oficina.
 4. **Rodar a pesquisa com pais** (Google Forms, 2 semanas) → primeiro conteúdo com dados próprios.
 5. **Produzir o Guia da Raiz** (PDF, 8–10 páginas, identidade navy/amarelo/rosa) + automação de DM com a palavra RAIZ.
-6. **Gravar um lote de 8 Reels** a partir do banco de ganchos acima (1 dia de gravação = 1 mês de conteúdo).
-7. **Medir mensalmente:** salvamentos e compartilhamentos (sinal de autoridade), DMs com a palavra-chave, inscritos na aula e conversão da aula em programa.
+6. **Montar o Desafio de 5 dias** (roteiro diário + grupo de WhatsApp) como produto de entrada.
+7. **Gravar um lote de 8 Reels** a partir do banco de ganchos acima (1 dia de gravação = 1 mês de conteúdo).
+8. **Medir mensalmente:** salvamentos e compartilhamentos (sinal de autoridade), DMs com a palavra-chave, inscritos na aula e conversão da aula em programa.
 
 ---
 
 ### Fontes consultadas
-- [Comunidade MIE: Dáphne Ducar](https://daphneducar.com.br/metodo-mie/)
+- Prints dos feeds de @daphneducar, @leofraimanoficial e @opee_educacao (dezembro de 2026)
+- [Comunidade MIE (site daphneducar.com.br)](https://daphneducar.com.br/metodo-mie/)
 - [Leo Fraiman (@leofraimanoficial)](https://www.instagram.com/leofraimanoficial/) · [OPEE Educação (@opee_educacao)](https://www.instagram.com/opee_educacao/)
 - [Leo Fraiman: "não são os adolescentes que não têm limites, são os pais" (Colégio Notre Dame)](https://colegionotredame.g12.br/leo-fraiman-nao-sao-os-adolescentes-que-nao-tem-limites-sao-os-pais/)
 - ["Síndrome do imperador": quando os pais criam pequenos tiranos (Gazeta do Povo)](https://www.gazetadopovo.com.br/ideias/sindrome-imperador-quando-pais-criam-pequenos-tiranos-casa/)
