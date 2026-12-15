@@ -1,0 +1,28 @@
+@page{size:827px 1170px;margin:0}
+html,body{background:var(--papel)}
+.pg{width:827px;height:1170px;position:relative;overflow:hidden;page-break-after:always;padding:48px 44px;background:var(--papel);color:var(--tinta);font-family:News,serif}
+.pg.esc{background:var(--ameixa);color:var(--papel)}
+.sec{font-family:Hanken;font-weight:700;font-size:11px;letter-spacing:1px;color:var(--cinza);margin-bottom:10px}
+.esc .sec{color:#BFB3C8}
+h1{font-family:Bodoni;font-weight:600;font-size:40px;line-height:1.06;letter-spacing:-.5px;margin-bottom:14px}
+h1 em{font-style:italic;font-weight:500}
+h2{font-family:Hanken;font-weight:800;font-size:13px;letter-spacing:.3px;margin:18px 0 6px}
+p,li,td{font-size:13.5px;line-height:1.5}
+.lead{font-size:15.5px;color:#4D4656;max-width:640px;margin-bottom:18px}
+.esc .lead{color:#D8CEDF}
+ul{padding-left:18px} li{margin:3px 0}
+table{width:100%;border-collapse:collapse;margin-top:8px}
+th{font-family:Hanken;font-weight:700;font-size:11px;letter-spacing:.5px;text-align:left;color:var(--cinza);padding:6px 8px 6px 0;border-bottom:1px solid #D8CFC2}
+td{padding:7px 8px 7px 0;border-bottom:1px solid #E2DACE;vertical-align:top}
+.col2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.img{display:block;border:1px solid #DDD3C6}
+.cap{font-family:Hanken;font-weight:700;font-size:11.5px;margin-top:7px}
+.cap span{display:block;font-family:News;font-weight:400;font-size:12px;color:var(--cinza);margin-top:2px}
+.sw{height:84px;padding:10px;color:#fff;font-family:Hanken;font-size:11px;font-weight:700;display:flex;flex-direction:column;justify-content:flex-end}
+.ok{color:#2E7D4F;font-weight:700} .no{color:#A8302C;font-weight:700} .md{color:#9A6B00;font-weight:700}
+.tag{display:inline-block;font-family:Hanken;font-weight:700;font-size:11px;padding:3px 9px;border-radius:20px;color:#fff;margin:2px 3px 2px 0}
+.rodape{position:absolute;left:44px;right:44px;bottom:30px;font-family:Hanken;font-size:10.5px;color:var(--cinza);display:flex;justify-content:space-between}
+.esc .rodape{color:#BFB3C8}
+.box{background:var(--papel2);padding:14px 16px;border-radius:4px;margin-top:12px}
+.esc .box{background:rgba(255,255,255,.07)}
+.num{font-family:Bodoni;font-weight:600;font-size:30px;line-height:1}

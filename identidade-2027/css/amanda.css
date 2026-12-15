@@ -1,0 +1,12 @@
+/* Amanda Martinelli · identidade pessoal (deriva de base.css) */
+:root{--blush:#F5E6E0;--vinho:#3A1E33;--rosa:#C55784;--rosaE:#A8416C;--rosaC:#F0A9C4;--lilas:#6D3F7C}
+.a-claro{background:var(--blush);color:var(--tinta)}
+.a-escuro{background:var(--vinho);color:var(--blush)}
+.a-man{font-family:Bodoni;font-weight:500;font-style:italic;font-size:100px;line-height:1.04;letter-spacing:-1px}
+.a-man b{font-style:normal;font-weight:600}
+.a-serie{font-family:Hanken;font-weight:800;font-size:25px;letter-spacing:5px;text-transform:uppercase}
+.a-assin{font-family:Mao;font-weight:700;font-size:60px;line-height:1}
+.fotoA{position:absolute;overflow:hidden;background:
+  radial-gradient(ellipse at 70% 20%, rgba(255,236,214,.9) 0%, rgba(255,236,214,0) 40%),
+  radial-gradient(ellipse at 45% 45%, #E9C2A8 0%, #C9967E 30%, #8C5F57 62%, #4B2E33 100%)}
+.fotoA span,.fotoL span{position:absolute;left:40px;top:290px;font-family:Hanken;font-weight:700;font-size:22px;letter-spacing:3px;color:#fff;opacity:.8;text-transform:uppercase}
