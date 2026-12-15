@@ -3,6 +3,8 @@
 
 Dezembro 2026 · Referências modeladas: @daphneducar, @leofraimanoficial, @opee_educacao
 
+> **Atualização (15/12):** a identidade visual passa a ser a da proposta **Revista das Emoções**, e a divisão entre os perfis está em [`ecossistema-instagram-2027.md`](ecossistema-instagram-2027.md).
+
 > **Fontes.** Esta análise usa os prints dos três feeds (cerca de 36 posts mais recentes de cada um, bio e destaques) e o posicionamento público de cada referência (livros, métodos, entrevistas). Os prints mostram formato, capa e tema. Não mostram números de views ou engajamento por post.
 
 ---
@@ -198,7 +200,7 @@ A Daphne ficou conhecida por tornar visível a emoção (fósforos, potes, garra
 - Terra compactada × terra fofa: a casa onde só tem bronca × a casa onde tem escuta.
 - Uma muda que a família "planta" na Oficina, filmada ao longo das semanas (série de acompanhamento).
 
-Visual: mesa de madeira clara, vaso de vidro, fundo navy da marca, etiquetas amarelas e rosa. Em pouco tempo, quem vir **um vaso de vidro com raiz** no feed reconhece a Oficina.
+Visual: mesa de madeira clara, vaso de vidro, fundo papel (#F4EFE7) ou ameixa (#2A1838), etiquetas na cor da editoria (identidade "Revista das Emoções"). Em pouco tempo, quem vir **um vaso de vidro com raiz** no feed reconhece a Oficina.
 
 ### Séries fixas (capa padrão + número de episódio, como o "Momento Café")
 - **"Não é birra, é…" #01, #02…** (segunda-feira): um comportamento por semana, como Reels ou Experimento da Raiz.
@@ -206,7 +208,7 @@ Visual: mesa de madeira clara, vaso de vidro, fundo navy da marca, etiquetas ama
 - **"Raiz da semana"** (sexta-feira): uma reflexão para o pai sobre si mesmo, em vídeo curto ou frase.
 
 ### Grid e capas
-- A capa dos Reels é **a frase-tese** em letras grandes (Poppins 800, a fonte atual), branca e amarela sobre a imagem, com no máximo 7 palavras. O Leo prova que a capa já é o conteúdo.
+- A capa dos Reels segue o padrão da **Revista das Emoções**: manchete em Bodoni com uma virada em itálico, fólio com editoria e número, cinco pontos. É **a frase-tese**, com no máximo 7 palavras. O Leo prova que a capa já é o conteúdo.
 - O cenário é sempre o mesmo: o mesmo canto, a mesma cor de roupa ou acessório e o vaso da raiz no quadro.
 
 ---
@@ -306,7 +308,7 @@ Oferta: programa para o filho + programa para os pais (pacote família)
 2. **Decidir o nome do método, o rosto principal e o cenário fixo de gravação** (incluindo o vaso da raiz).
 3. **Levantar os números de prova** da Oficina.
 4. **Rodar a pesquisa com pais** (Google Forms, 2 semanas) → primeiro conteúdo com dados próprios.
-5. **Produzir o Guia da Raiz** (PDF, 8–10 páginas, identidade navy/amarelo/rosa) + automação de DM com a palavra RAIZ.
+5. **Produzir o Guia da Raiz** (PDF, 8–10 páginas, identidade Revista das Emoções: papel, ameixa e as cinco cores das editorias) + automação de DM com a palavra RAIZ.
 6. **Montar o Desafio de 5 dias** (roteiro diário + grupo de WhatsApp) como produto de entrada.
 7. **Gravar um lote de 8 Reels** a partir do banco de ganchos acima (1 dia de gravação = 1 mês de conteúdo).
 8. **Medir mensalmente:** salvamentos e compartilhamentos (sinal de autoridade), DMs com a palavra-chave, inscritos na aula e conversão da aula em programa.
